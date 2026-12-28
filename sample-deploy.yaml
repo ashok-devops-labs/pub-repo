@@ -6,14 +6,14 @@ spec:
   replicas: 1
   selector:
     matchLabels:
-      app: hello-skaffold-gke
+      app: hello-skaffold-ask
   template:
     metadata:
       labels:
-        app: hello-skaffold-gke
+        app: hello-skaffold-ask
     spec:
       containers:
-        - name: hello-skaffold-gke
+        - name: hello-skaffold-ask
           image: published-image-name-here
           ports:
             - containerPort: 8080
