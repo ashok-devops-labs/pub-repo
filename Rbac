@@ -1,6 +1,6 @@
 <!-- loiof892faf6467b43648fbc69f46efd832f -->
 
-# RBAC Manifest Templates for Kyma
+# RBAC Manifest Templates for Prod Env
 
 Use the following manifest templates to implement the recommended RBAC \(Kubernetes role-based access control\) patterns in your Kyma cluster.
 
